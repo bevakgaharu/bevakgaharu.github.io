@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Bimbel BGA, aplikasi orang tua",
+  "short_name": "Bimbel BGA",
+  "description": "Kabar jam tiba dan pulang, penjemputan, iuran, dan pengumuman Bimbel Bevak Gaharu Assue.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#10306b",
+  "icons": [
+    { "src": "ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
