@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unduh aplikasi | Yayasan Bevak Gaharu Assue</title>
+<meta name="description" content="Unduh aplikasi PKBM, Bimbel, dan SATU BGA untuk Android, iPhone, dan Windows, lengkap dengan cara memasangnya.">
+<meta name="theme-color" content="#5c1a1f">
+<link rel="canonical" href="https://bevakgaharu.com/unduh/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Unduh aplikasi Bevak Gaharu Assue">
+<meta property="og:description" content="Aplikasi PKBM, Bimbel, dan SATU BGA untuk Android, iPhone, dan Windows, lengkap dengan cara memasangnya.">
+<meta property="og:url" content="https://bevakgaharu.com/unduh/">
+<meta property="og:image" content="https://bevakgaharu.com/pratinjau.jpg">
+<link rel="icon" type="image/png" href="../satu/ikon-tab.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Onest:wght@400;600&amp;display=swap">
+<style>
+:root {
+  color-scheme: light dark;
+  --paper: oklch(0.982 0.006 85); --paper-2: oklch(0.957 0.013 82);
+  --ink: oklch(0.235 0.014 30); --ink-2: oklch(0.43 0.016 35);
+  --line: oklch(0.87 0.016 70); --line-2: oklch(0.6 0.02 60);
+  --atap: oklch(0.355 0.112 18); --on-atap: oklch(0.975 0.01 85);
+  --btn: oklch(0.355 0.112 18); --btn-h: oklch(0.42 0.125 20); --btn-ink: oklch(0.975 0.01 85);
+  --tautan: oklch(0.385 0.12 18); --gold: oklch(0.7 0.12 76); --gold-soft: oklch(0.94 0.04 86); --focus: oklch(0.5 0.15 50);
+  --white: oklch(1 0 0);
+  --font-display: "Marcellus", "Times New Roman", serif;
+  --font-body: "Onest", "Segoe UI", "Noto Sans", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: oklch(0.175 0.02 20); --paper-2: oklch(0.225 0.024 20);
+    --ink: oklch(0.945 0.01 80); --ink-2: oklch(0.8 0.016 70);
+    --line: oklch(0.33 0.024 20); --line-2: oklch(0.6 0.03 20);
+    --atap: oklch(0.3 0.085 18);
+    --btn: oklch(0.8 0.12 82); --btn-h: oklch(0.86 0.1 86); --btn-ink: oklch(0.26 0.05 55);
+    --tautan: oklch(0.82 0.085 30); --gold-soft: oklch(0.3 0.045 70); --focus: oklch(0.83 0.13 82);
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 var(--font-body); -webkit-text-size-adjust: 100%; }
+.wadah { width: 100%; max-width: 64rem; margin-inline: auto; padding-inline: clamp(20px, 4.5vw, 48px); }
+.atap { background: var(--atap); border-bottom: 3px solid var(--gold); }
+.atap .wadah { min-height: 60px; display: flex; align-items: center; }
+.atap a { color: var(--on-atap); font: 400 1.15rem/1.2 var(--font-display); text-decoration: none; padding: 8px 0; }
+.atap a:hover { text-decoration: underline; text-underline-offset: 4px; }
+main { padding-block: clamp(28px, 5vw, 56px) 64px; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.15; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 3.1rem); }
+h2 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); margin-top: 56px; }
+h3 { font-size: 1.35rem; }
+p { margin: 0; text-wrap: pretty; }
+a { color: var(--tautan); text-underline-offset: 3px; }
+.lead { margin-top: 12px; max-width: 58ch; color: var(--ink-2); font-size: 1.08rem; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[hidden] { display: none !important; }
+
+.pilih { border: 0; margin: 28px 0 0; padding: 0; }
+.pilih legend { padding: 0; font-weight: 600; margin-bottom: 8px; }
+.pilih div { display: inline-flex; max-width: 100%; border: 1px solid var(--line-2); border-radius: 12px; padding: 4px; gap: 4px; }
+.pilih label { position: relative; cursor: pointer; }
+.pilih input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.pilih span { display: block; padding: 9px clamp(12px, 3vw, 22px); border-radius: 8px; font-weight: 600; }
+.pilih span:hover { background: var(--paper-2); }
+.pilih input:checked + span { background: var(--btn); color: var(--btn-ink); }
+.pilih input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+.daftar { list-style: none; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.apl { display: grid; grid-template-columns: 72px 1fr auto; gap: 6px 20px; align-items: center; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.apl img { width: 72px; height: 72px; border-radius: 16px; background: var(--white); object-fit: contain; grid-row: span 2; border: 1px solid var(--line); }
+.apl .untuk { color: var(--ink-2); }
+.aksi { grid-column: 3; grid-row: 1 / span 2; text-align: center; min-width: 13rem; }
+.versi { margin-top: 6px; color: var(--ink-2); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.baru { grid-column: 2 / -1; background: var(--gold-soft); padding: 8px 12px; border-radius: 8px; font-size: 0.95rem; }
+.btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 8px 22px; border-radius: 999px; background: var(--btn); color: var(--btn-ink); font-weight: 600; line-height: 1.2; text-decoration: none; }
+.btn:hover { background: var(--btn-h); }
+.btn svg { width: 20px; height: 20px; flex: none; }
+
+.cara { margin: 20px 0 0; padding: 0; list-style: none; counter-reset: c; max-width: 46rem; }
+.cara li { counter-increment: c; position: relative; padding: 0 0 18px 52px; min-height: 52px; }
+.cara li::before { content: counter(c); position: absolute; left: 0; top: -3px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; border: 1.5px solid var(--gold); font: 400 1.1rem/1 var(--font-display); }
+.catatan { max-width: 46rem; background: var(--paper-2); border-radius: 12px; padding: 16px 20px; margin-top: 8px; }
+.catatan p + p { margin-top: 8px; }
+.tanya { max-width: 46rem; margin-top: 16px; border-top: 1px solid var(--line); }
+details { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; padding: 14px 0; font-weight: 600; }
+details p { padding-bottom: 16px; color: var(--ink-2); }
+@media (max-width: 44rem) {
+  .apl { grid-template-columns: 60px 1fr; gap: 4px 16px; }
+  .apl img { width: 60px; height: 60px; border-radius: 14px; }
+  .aksi { grid-column: 1 / -1; grid-row: auto; margin-top: 14px; }
+  .baru { grid-column: 1 / -1; margin-top: 8px; }
+  .pilih div { display: flex; } .pilih label { flex: 1; text-align: center; }
+}
+</style>
+</head>
+<body>
+<header class="atap"><div class="wadah"><a href="https://bevakgaharu.com/">Yayasan Bevak Gaharu Assue</a></div></header>
+<main class="wadah">
+  <h1>Unduh aplikasi</h1>
+  <p class="lead">Pilih perangkat, lalu aplikasi yang diperlukan. Tombol di halaman ini selalu memberikan versi terbaru.</p>
+
+  <fieldset class="pilih">
+    <legend>Perangkat Anda</legend>
+    <div>
+      <label><input type="radio" name="alat" value="android" checked><span>Android</span></label>
+      <label><input type="radio" name="alat" value="iphone"><span>iPhone</span></label>
+      <label><input type="radio" name="alat" value="windows"><span>Laptop</span></label>
+    </div>
+  </fieldset>
+
+  <ul class="daftar">
+    <li class="apl" data-id="pkbm" data-apk="PKBM-BGA.apk" data-web="https://bevakgaharu.com/lms/">
+      <img src="../lms/ikon-192.png" alt="" width="72" height="72">
+      <h3>PKBM BGA</h3>
+      <p class="untuk">Untuk warga belajar dan tutor: materi, tugas, dan ujian. Masuk dengan akun LMS.</p>
+      <div class="aksi"><a class="btn" href="PKBM-BGA.apk" download="PKBM-BGA.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="t">Unduh</span><span class="sr"> PKBM BGA</span></a><p class="versi">Versi terbaru</p></div>
+    </li>
+    <li class="apl" data-id="bimbel" data-apk="Bimbel-BGA.apk" data-web="https://bevakgaharu.com/bimbel/">
+      <img src="../bimbel/ikon-192.png" alt="" width="72" height="72">
+      <h3>Bimbel BGA</h3>
+      <p class="untuk">Untuk orang tua murid Bimbel: kabar tiba dan pulang, penjemputan, dan iuran. Masuk dengan kode keluarga.</p>
+      <div class="aksi"><a class="btn" href="Bimbel-BGA.apk" download="Bimbel-BGA.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="t">Unduh</span><span class="sr"> Bimbel BGA</span></a><p class="versi">Versi terbaru</p></div>
+    </li>
+    <li class="apl" data-id="satu" data-web="https://bevakgaharu.com/satu/">
+      <img src="../satu/ikon-192.png" alt="" width="72" height="72">
+      <h3>SATU BGA</h3>
+      <p class="untuk">Khusus pengurus: Yayasan, Bimbel, Kursus Komputer, dan Unit Usaha. Dipasang langsung dari peramban.</p>
+      <div class="aksi"><a class="btn" href="https://bevakgaharu.com/satu/"><span class="t">Buka untuk dipasang</span><span class="sr"> SATU BGA</span></a><p class="versi">Selalu versi terbaru</p></div>
+    </li>
+  </ul>
+
+  <section aria-labelledby="judulCara">
+    <h2 id="judulCara">Cara memasang</h2>
+    <div data-cara="android">
+      <ol class="cara">
+        <li>Tekan <b>Unduh</b> pada aplikasi yang dipilih. Bila Chrome bertanya tentang berkas ini, tekan <b>Tetap unduh</b>.</li>
+        <li>Buka berkasnya dari pemberitahuan unduhan, atau dari folder <b>Download</b> di aplikasi File.</li>
+        <li>Bila muncul pesan sumber tidak dikenal, tekan <b>Setelan</b>, nyalakan <b>Izinkan dari sumber ini</b>, lalu kembali. Ini hanya perlu sekali.</li>
+        <li>Tekan <b>Instal</b>, tunggu selesai, lalu tekan <b>Buka</b> dan masuk.</li>
+      </ol>
+      <div class="catatan"><p>Pasang hanya berkas yang diunduh dari <b>bevakgaharu.com</b>. Setelah selesai, izin sumber tadi boleh dimatikan lagi.</p><p>Untuk SATU BGA: buka lewat Chrome, tekan menu titik tiga, lalu <b>Tambahkan ke layar utama</b> atau <b>Instal aplikasi</b>.</p></div>
+    </div>
+    <div data-cara="iphone" hidden>
+      <ol class="cara">
+        <li>Buka halaman ini di <b>Safari</b>, lalu tekan <b>Buka untuk dipasang</b> pada aplikasi yang dipilih.</li>
+        <li>Tekan tombol <b>Bagikan</b>, yaitu kotak dengan panah ke atas.</li>
+        <li>Geser ke bawah, pilih <b>Tambah ke Layar Utama</b>, lalu tekan <b>Tambah</b>.</li>
+        <li>Buka aplikasinya dari ikon di layar utama, lalu masuk.</li>
+      </ol>
+      <div class="catatan"><p>Aplikasi ini tidak ada di App Store. Pemasangan dari Safari sudah cukup.</p></div>
+    </div>
+    <div data-cara="windows" hidden>
+      <ol class="cara">
+        <li>Buka halaman ini di <b>Chrome</b> atau <b>Edge</b>, lalu tekan <b>Buka untuk dipasang</b> pada aplikasi yang dipilih.</li>
+        <li>Tekan ikon pasang di ujung kanan kolom alamat. Bila tidak terlihat, buka menu peramban dan cari pilihan <b>Instal</b>.</li>
+        <li>Tekan <b>Instal</b>. Aplikasi terbuka di jendela sendiri dan muncul di menu Start.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="judulPerbarui">
+    <h2 id="judulPerbarui">Memperbarui dan bantuan</h2>
+    <div class="tanya">
+      <details open><summary>Bagaimana mendapat versi baru?</summary><p data-cara="android">Buka halaman ini lagi dan bandingkan nomor versinya. Bila lebih baru, tekan Unduh lalu Instal. Aplikasi lama tidak perlu dihapus.</p><p data-cara="iphone" hidden>Tidak perlu memasang ulang. Aplikasi memakai versi terbaru setelah ditutup lalu dibuka lagi saat ada internet.</p><p data-cara="windows" hidden>Tidak perlu memasang ulang. Aplikasi memakai versi terbaru setelah ditutup lalu dibuka lagi saat ada internet.</p></details>
+      <details><summary>Muncul tulisan aplikasi tidak terpasang</summary><p>Pastikan ruang penyimpanan masih cukup, lalu unduh ulang berkasnya. Bila tetap gagal, hubungi kami dan sebutkan merek HP serta pesan yang muncul.</p></details>
+      <details><summary>Lupa akun atau kode keluarga</summary><p>Akun LMS diurus oleh PKBM. Kode keluarga diberikan oleh Bimbel.</p></details>
+    </div>
+    <p style="margin-top:20px"><a href="https://wa.me/6282238786346?text=Halo%2C%20saya%20perlu%20bantuan%20memasang%20aplikasi%20Bevak%20Gaharu%20Assue." target="_blank" rel="noopener">Minta bantuan lewat WhatsApp</a></p>
+  </section>
+</main>
+<script>
+(function () {
+  'use strict';
+  var semua = function (s, d) { return Array.prototype.slice.call((d || document).querySelectorAll(s)); };
+  var info = {};
+
+  function atur(alat) {
+    semua('[data-cara]').forEach(function (e) { e.hidden = e.getAttribute('data-cara') !== alat; });
+    semua('.apl').forEach(function (li) {
+      var apk = alat === 'android' && li.getAttribute('data-apk'), a = li.querySelector('.btn'), i = info[li.getAttribute('data-id')];
+      a.href = apk ? apk + (i ? '?v=' + encodeURIComponent(i.versi) : '') : li.getAttribute('data-web');
+      if (apk) a.setAttribute('download', apk); else a.removeAttribute('download');
+      li.querySelector('.t').textContent = apk ? 'Unduh' : 'Buka untuk dipasang';
+      var svg = a.querySelector('svg'); if (svg) svg.style.display = apk ? '' : 'none';
+      li.querySelector('.versi').textContent = apk ? (i ? 'Versi ' + i.versi + ', ' + i.ukuran : 'Versi terbaru') : 'Selalu versi terbaru';
+      var b = li.querySelector('.baru'); if (b) b.hidden = !apk;
+    });
+  }
+  function alatKini() { return document.querySelector('input[name=alat]:checked').value; }
+
+  /* Nomor versi dibaca dari dalam berkas APK itu sendiri. Mengganti berkasnya sudah cukup, tidak ada angka yang perlu diketik. */
+  function ambil(url, rentang) {
+    return fetch(url, { headers: { Range: 'bytes=' + rentang }, cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      var cr = /bytes (\d+)-\d+\/(\d+)/.exec(r.headers.get('Content-Range') || '');
+      return r.arrayBuffer().then(function (b) { return { d: new DataView(b), mulai: r.status === 206 && cr ? +cr[1] : 0, total: r.status === 206 && cr ? +cr[2] : b.byteLength }; });
+    });
+  }
+  function versiApk(url) {
+    var total;
+    return ambil(url, '-66000').then(function (x) {
+      total = x.total;
+      var d = x.d, i = d.byteLength - 22; while (i >= 0 && d.getUint32(i, true) !== 0x06054b50) i--;
+      if (i < 0) throw new Error('bukan zip');
+      var n = d.getUint16(i + 10, true), p = d.getUint32(i + 16, true) - x.mulai, dek = new TextDecoder();
+      if (p < 0) throw new Error('daftar isi terlalu jauh');
+      while (n--) {
+        var pn = d.getUint16(p + 28, true), nama = dek.decode(new Uint8Array(d.buffer, p + 46, pn));
+        if (nama === 'AndroidManifest.xml') return { cara: d.getUint16(p + 10, true), isi: d.getUint32(p + 20, true), letak: d.getUint32(p + 42, true) };
+        p += 46 + pn + d.getUint16(p + 30, true) + d.getUint16(p + 32, true);
+      }
+      throw new Error('tanpa manifes');
+    }).then(function (m) {
+      return ambil(url, m.letak + '-' + (m.letak + m.isi + 4096)).then(function (y) {
+        var o = m.letak - y.mulai, a = o + 30 + y.d.getUint16(o + 26, true) + y.d.getUint16(o + 28, true), isi = new Uint8Array(y.d.buffer, a, m.isi);
+        if (m.cara === 0) return isi.slice().buffer;
+        return new Response(new Blob([isi]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer();
+      });
+    }).then(function (b) { return { versi: bacaVersi(new DataView(b)), ukuran: total >= 1048576 ? (total / 1048576).toFixed(1).replace('.', ',') + ' MB' : Math.round(total / 1024) + ' KB' }; });
+  }
+  function bacaVersi(d) {
+    var p = 8, teks = null, peta = [];
+    while (p < d.byteLength) {
+      var jenis = d.getUint16(p, true), pj = d.getUint32(p + 4, true); if (!pj) break;
+      if (jenis === 0x0001) teks = p;
+      else if (jenis === 0x0180) for (var k = p + 8; k < p + pj; k += 4) peta.push(d.getUint32(k, true));
+      else if (jenis === 0x0102) {
+        var a = p + 16 + d.getUint16(p + 24, true), lebar = d.getUint16(p + 26, true), n = d.getUint16(p + 28, true);
+        for (var i = 0; i < n; i++, a += lebar) if (peta[d.getUint32(a + 4, true)] === 0x0101021c && d.getUint8(a + 15) === 3) return ambilTeks(d, teks, d.getUint32(a + 16, true));
+        break;
+      }
+      p += pj;
+    }
+    throw new Error('versi tidak terbaca');
+  }
+  function ambilTeks(d, s, i) {
+    var u8 = d.getUint32(s + 16, true) & 256, o = s + d.getUint32(s + 20, true) + d.getUint32(s + 28 + i * 4, true), n;
+    if (u8) { o += d.getUint8(o) & 128 ? 2 : 1; n = d.getUint8(o); if (n & 128) { n = (n & 127) << 8 | d.getUint8(o + 1); o++; } return new TextDecoder().decode(new Uint8Array(d.buffer, o + 1, n)); }
+    n = d.getUint16(o, true); return new TextDecoder('utf-16le').decode(new Uint8Array(d.buffer, o + 2, n * 2));
+  }
+
+  function ingat(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { } return null; }
+
+  var ua = navigator.userAgent, awal = /Android/i.test(ua) ? 'android' : /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'iphone' : 'windows';
+  document.querySelector('input[value=' + awal + ']').checked = true;
+  semua('input[name=alat]').forEach(function (r) { r.addEventListener('change', function () { atur(r.value); }); });
+  atur(awal);
+
+  semua('.apl[data-apk]').forEach(function (li) {
+    var id = li.getAttribute('data-id'), kunci = 'unduh.' + id;
+    versiApk(li.getAttribute('data-apk')).then(function (v) {
+      info[id] = v;
+      var lama = ingat(kunci);
+      if (lama && lama !== v.versi) { var p = document.createElement('p'); p.className = 'baru'; p.textContent = 'Ada versi baru. Terakhir Anda mengunduh versi ' + lama + '.'; li.appendChild(p); }
+      atur(alatKini());
+    }).catch(function (e) { if (window.console) console.warn('versi', id, e); });
+    li.querySelector('.btn').addEventListener('click', function () { if (alatKini() === 'android' && info[id]) { ingat(kunci, info[id].versi); var b = li.querySelector('.baru'); if (b) b.remove(); } });
+  });
+})();
+</script>
+</body>
+</html>
