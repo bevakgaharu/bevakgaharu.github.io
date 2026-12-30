@@ -1,5 +1,5 @@
 /* SATU BGA: kerangka aplikasi disimpan di perangkat; data lembaga tidak pernah disimpan di sini. */
-const VERSI = 'satubga-ceb0c40e56fb', HURUF = 'satubga-huruf', TITIPAN = 'satubga-titipan';
+const VERSI = 'satubga-a15d31af61da', HURUF = 'satubga-huruf', TITIPAN = 'satubga-titipan';
 const ISI = ['./', 'manifest.webmanifest', 'ikon-tab.png', 'ikon-192.png', 'ikon-512.png', 'ikon-iphone.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSI).then(c => c.addAll(ISI.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('satubga-') && ![VERSI, HURUF, TITIPAN].includes(x)).map(x => caches.delete(x)))).then(() => self.clients.claim())));

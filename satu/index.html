@@ -3223,7 +3223,7 @@ details.mtr-modul>summary:focus-visible{outline:2px solid var(--focus);outline-o
       : s.jenis === 'Tamat Calistung' ? 'telah <b>menuntaskan seluruh lima level</b> membaca, menulis, dan berhitung dalam program Calistung Berjenjang.'
       : 'atas <b>kerajinan belajar</b> dengan kehadiran pendampingan belajar sekurang-kurangnya 85 persen' + (s.keterangan ? ' pada ' + esc(s.keterangan) : '') + '.';
     var duaTtd = s.jenis === 'Level' || s.jenis === 'Tamat Calistung';
-    var url = String(APP.urlApp || '').replace(/\/a\/macros\/[^\/]+\/s\//, '/macros/s/').replace(/\/a\/[^\/]+\/macros\/s\//, '/macros/s/') + '?cek=' + encodeURIComponent(s.nomor);
+    var url = 'https://bevakgaharu.com/cek/?no=' + encodeURIComponent(s.nomor);
     var qr = 'https://api.qrserver.com/v1/create-qr-code/?size=180x180&margin=0&data=' + encodeURIComponent(url);
     var h = '<div class="sertif"><div class="sf-bingkai"><div class="sf-dalam">' +
       '<div class="sf-atas"><img src="' + LOGO.yayasan + '" alt="" class="sf-logo bulat"><div class="sf-lembaga"><div>YAYASAN BEVAK GAHARU ASSUE</div><div class="sf-lb">BIMBEL BEVAK GAHARU ASSUE</div><div class="sf-mt">Tumbuh Cerdas</div></div><img src="' + LOGO.bimbel + '" alt="" class="sf-logo utuh"></div>' +
@@ -4131,7 +4131,7 @@ details.mtr-modul>summary:focus-visible{outline:2px solid var(--focus);outline-o
         }).catch(function () { btn.disabled = false; btn.textContent = 'Terbitkan'; });
       } }], { grid: false });
   }
-  function urlCek(nomor) { return String(APP.urlApp || '').replace(/\/a\/macros\/[^\/]+\/s\//, '/macros/s/').replace(/\/a\/[^\/]+\/macros\/s\//, '/macros/s/') + '?cek=' + encodeURIComponent(nomor); }
+  function urlCek(nomor) { return 'https://bevakgaharu.com/cek/?no=' + encodeURIComponent(nomor); }
   function jamPelajaran(s) { var m = (Number(s.pertemuan) || 0) * (Number(s.durasi) || 90); return Math.round(m / 45); }
   function cetakSertifikatK(s) {
     if (!s) return; var at = aturK();
