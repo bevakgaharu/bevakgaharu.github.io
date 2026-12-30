@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cek sertifikat Bevak Gaharu Assue</title>
+<meta name="description" content="Periksa keaslian sertifikat Bimbel dan Kursus Komputer Bevak Gaharu Assue.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://bevakgaharu.com/cek/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cek sertifikat Bevak Gaharu Assue">
+<meta property="og:description" content="Periksa keaslian sertifikat Bimbel dan Kursus Komputer.">
+<meta property="og:url" content="https://bevakgaharu.com/cek/">
+<meta property="og:image" content="https://bevakgaharu.com/pratinjau.jpg">
+<link rel="icon" type="image/png" href="https://bevakgaharu.com/satu/ikon-tab.png">
+<style>
+:root{--kertas:oklch(.975 .008 90);--kartu:oklch(.995 .003 90);--tinta:oklch(.27 .04 25);--redup:oklch(.47 .03 30);--garis:oklch(.86 .02 60);--marun:oklch(.35 .1 22);--marun-h:oklch(.3 .09 22);--di-marun:oklch(.98 .01 90);--sah:oklch(.42 .1 155);--salah:oklch(.47 .16 28);--fokus:oklch(.6 .12 80)}
+@media (prefers-color-scheme:dark){:root{--kertas:oklch(.2 .02 25);--kartu:oklch(.25 .025 25);--tinta:oklch(.94 .01 90);--redup:oklch(.76 .02 80);--garis:oklch(.42 .03 30);--marun:oklch(.82 .1 85);--marun-h:oklch(.87 .09 85);--di-marun:oklch(.24 .05 25);--sah:oklch(.8 .13 155);--salah:oklch(.76 .13 28)}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;display:grid;place-items:center;padding:1.5rem 1rem;background:var(--kertas);color:var(--tinta);font:1rem/1.55 system-ui,'Segoe UI',sans-serif}
+main{width:100%;max-width:29rem;background:var(--kartu);border:1px solid var(--garis);border-radius:1rem;padding:1.75rem 1.5rem}
+h1{font-size:1.45rem;line-height:1.25;margin:0 0 .35rem}h2{font-size:1.2rem;margin:0 0 .5rem}p{margin:0 0 .75rem}
+label{display:block;font-weight:600;margin:1.1rem 0 .35rem}
+input{width:100%;font:inherit;color:inherit;background:transparent;border:1px solid var(--redup);border-radius:.6rem;padding:.7rem .8rem}
+button{font:inherit;font-weight:600;width:100%;margin-top:.75rem;padding:.75rem;border:0;border-radius:.6rem;background:var(--marun);color:var(--di-marun);cursor:pointer}
+button:hover{background:var(--marun-h)}button:disabled{opacity:.65;cursor:default}
+:focus-visible{outline:3px solid var(--fokus);outline-offset:2px}
+#hasil{margin-top:1.35rem;padding-top:1.35rem;border-top:1px solid var(--garis)}#hasil[hidden]{display:none}
+.sah h2{color:var(--sah)}.salah h2{color:var(--salah)}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem}dt{color:var(--redup)}dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+footer{margin-top:1.4rem;color:var(--redup);font-size:.92rem}a{color:var(--marun)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Cek keaslian sertifikat</h1>
+  <p>Untuk sertifikat Bimbel dan Kursus Komputer Bevak Gaharu Assue.</p>
+  <form id="f" novalidate>
+    <label for="no">Nomor sertifikat</label>
+    <input id="no" name="no" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="80" placeholder="Tulis nomor seperti yang tercetak">
+    <button id="b" type="submit">Periksa sertifikat</button>
+  </form>
+  <section id="hasil" aria-live="polite" hidden></section>
+  <footer><a href="https://bevakgaharu.com/">Yayasan Bevak Gaharu Assue</a></footer>
+</main>
+<noscript><p>Halaman ini memerlukan JavaScript.</p></noscript>
+<script>
+(function () {
+  var SERVER = 'https://script.google.com/macros/s/AKfycbx15fbXAAr6f-yf7qBcmgZjwyUhXilopG4OxrrYlHX-oUwRJbWDKRO_8vxOahxyN6Q1/exec';
+  var f = document.getElementById('f'), no = document.getElementById('no'), b = document.getElementById('b'), h = document.getElementById('hasil');
+  function el(t, isi) { var e = document.createElement(t); e.textContent = isi; return e; }
+  function tampil(kelas, judul, ket, baris) {
+    h.className = kelas; h.textContent = ''; h.appendChild(el('h2', judul));
+    if (ket) h.appendChild(el('p', ket));
+    if (baris) { var d = document.createElement('dl'); baris.forEach(function (r) { if (r[1]) { d.appendChild(el('dt', r[0])); d.appendChild(el('dd', r[1])); } }); h.appendChild(d); }
+    h.hidden = false;
+  }
+  function periksa(nomor) {
+    b.disabled = true; b.textContent = 'Memeriksa\u2026'; h.hidden = true;
+    var ctl = window.AbortController ? new AbortController() : null, jam = setTimeout(function () { if (ctl) ctl.abort(); }, 45000);
+    fetch(SERVER, { method: 'POST', body: JSON.stringify({ n: 'cek', a: { nomor: nomor } }), headers: { 'Content-Type': 'text/plain;charset=utf-8' }, credentials: 'omit', signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (x) {
+        if (!x.ok) return tampil('salah', 'Belum bisa diperiksa', x.pesan);
+        var s = x.hasil;
+        if (s.ada) tampil('sah', 'Sertifikat terdaftar', '', [['Nomor', s.nomor], ['Atas nama', s.nama], ['Sertifikat', s.judul], ['Diterbitkan', s.tanggal], ['Oleh', s.unit]]);
+        else tampil('salah', 'Sertifikat tidak ditemukan', 'Nomor ' + s.nomor + ' tidak terdaftar. Periksa lagi penulisannya, atau hubungi Yayasan Bevak Gaharu Assue untuk memastikan.');
+      })
+      .catch(function () { tampil('salah', 'Belum bisa diperiksa', 'Server tidak tersambung. Periksa internet lalu coba lagi. Ini bukan berarti sertifikatnya tidak sah.'); })
+      .then(function () { clearTimeout(jam); b.disabled = false; b.textContent = 'Periksa sertifikat'; });
+  }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault(); var v = no.value.trim();
+    if (!v) { tampil('salah', 'Nomor belum diisi', 'Tulis nomor yang tercetak di sertifikat.'); no.focus(); return; }
+    history.replaceState(null, '', '?no=' + encodeURIComponent(v)); periksa(v);
+  });
+  var q = new URLSearchParams(location.search), awal = (q.get('no') || q.get('cek') || '').trim().slice(0, 80);
+  if (awal) { no.value = awal; periksa(awal); }
+})();
+</script>
+</body>
+</html>
