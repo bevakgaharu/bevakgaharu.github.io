@@ -421,6 +421,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .kop-nama{font-size:16pt;font-weight:700;letter-spacing:.05em}
 .kop-sah{font-size:9.5pt}
 .kop-alamat{font-size:9pt;margin-top:.8mm}
+.kop-web{margin-top:0}
 .kop-garis{border-top:2.2pt solid var(--cetak-tinta);border-bottom:.75pt solid var(--cetak-tinta);height:1.1pt;margin:2.2mm 0 5mm}
 /* Surat */
 .srt-atas{display:flex;justify-content:space-between;align-items:flex-start;gap:8mm;margin:1mm 0 6mm}
@@ -805,7 +806,7 @@ details.mtr-modul>summary:focus-visible{outline:2px solid var(--focus);outline-o
 </style>
 </head>
 <body>
-<!-- SATUBGA-INDEX-0.9 -->
+<!-- SATUBGA-INDEX-0.9.1 -->
 <div id="app" class="app is-light mode-auto">
 
   <section id="layarMuat" class="muat" aria-live="polite">
@@ -1339,6 +1340,7 @@ details.mtr-modul>summary:focus-visible{outline:2px solid var(--focus);outline-o
 
   /* Identitas Yayasan untuk kop: data profil terbaru bila ada, selain itu ringkasan dari server */
   function identitasYayasan() { return Object.assign({}, DEF.y_profil && DEF.y_profil.awal ? DEF.y_profil.awal() : {}, APP.kop || {}, cariId('y_profil', 'profil') || {}); }
+  var KOP_WEB = '<div class="kop-alamat kop-web">Situs web: bevakgaharu.com</div>';   /* 0.9.1: di semua kop surat */
   function kopYayasan() {
     var pr = identitasYayasan();
     var sah = [];
@@ -1348,7 +1350,7 @@ details.mtr-modul>summary:focus-visible{outline:2px solid var(--focus);outline-o
     return '<div class="kop-wadah"><div class="kop"><img class="kop-logo bulat" src="' + LOGO.yayasan + '" alt=""><div class="kop-teks">' +
       '<div class="kop-nama">' + esc((pr.nama || 'Yayasan Bevak Gaharu Assue').toUpperCase()) + '</div>' +
       sah.map(function (x) { return '<div class="kop-sah">' + x + '</div>'; }).join('') +
-      '<div class="kop-alamat">Alamat: ' + esc(pr.alamat || 'Distrik Assue, Kabupaten Mappi, Provinsi Papua Selatan') + (kontak ? ' · ' + kontak : '') + '</div>' +
+      '<div class="kop-alamat">Alamat: ' + esc(pr.alamat || 'Distrik Assue, Kabupaten Mappi, Provinsi Papua Selatan') + (kontak ? ' · ' + kontak : '') + '</div>' + KOP_WEB +
       '</div><span class="kop-logo" aria-hidden="true"></span></div><div class="kop-garis"></div></div>';
   }
   function kopBimbel(at) {
@@ -1358,7 +1360,7 @@ details.mtr-modul>summary:focus-visible{outline:2px solid var(--focus);outline-o
       '<div class="kop-induk">' + esc((pr.nama || 'Yayasan Bevak Gaharu Assue').toUpperCase()) + '</div>' +
       '<div class="kop-nama">BIMBEL BEVAK GAHARU ASSUE</div>' +
       '<div class="kop-sah">Bimbingan Belajar Calistung dan Pendampingan Belajar</div>' +
-      '<div class="kop-alamat">Alamat: ' + esc(at.alamat || pr.alamat || 'Distrik Assue, Kabupaten Mappi, Provinsi Papua Selatan') + kontak + '</div>' +
+      '<div class="kop-alamat">Alamat: ' + esc(at.alamat || pr.alamat || 'Distrik Assue, Kabupaten Mappi, Provinsi Papua Selatan') + kontak + '</div>' + KOP_WEB +
       '</div><img class="kop-logo utuh" src="' + LOGO.bimbel + '" alt="Logo Bimbel Bevak Gaharu Assue"></div><div class="kop-garis"></div></div>';
   }
   function tunggalAman(k, id) { return Object.assign({}, DEF[k] && DEF[k].awal ? DEF[k].awal() : {}, cariId(k, id) || {}); }
@@ -3768,7 +3770,7 @@ details.mtr-modul>summary:focus-visible{outline:2px solid var(--focus);outline-o
     return '<div class="kop-wadah"><div class="kop"><img class="kop-logo bulat" src="' + LOGO.yayasan + '" alt=""><div class="kop-teks">' +
       '<div class="kop-induk">' + esc((pr.nama || 'Yayasan Bevak Gaharu Assue').toUpperCase()) + '</div>' +
       '<div class="kop-nama">' + esc(namaUnit.replace(/\s+yayasan\s+/i, ' ').toUpperCase()) + '</div>' + (sub ? '<div class="kop-sah">' + esc(sub) + '</div>' : '') +
-      '<div class="kop-alamat">Alamat: ' + esc(at.tempat || pr.alamat || 'Distrik Assue, Kabupaten Mappi, Provinsi Papua Selatan') + kontak + '</div>' +
+      '<div class="kop-alamat">Alamat: ' + esc(at.tempat || pr.alamat || 'Distrik Assue, Kabupaten Mappi, Provinsi Papua Selatan') + kontak + '</div>' + KOP_WEB +
       '</div><span class="kop-logo" aria-hidden="true"></span></div><div class="kop-garis"></div></div>';
   }
   function kopKursus() { var at = aturK(); return kopUnit(at.nama || 'Kursus Komputer Bevak Gaharu Assue', 'Pelatihan Komputer untuk Umum', at); }
